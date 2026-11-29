@@ -5,12 +5,15 @@ weight: 10
 
 # The pure-Go ecosystem {#the-pure-go-ecosystem}
 
-**333 organisations. 874 public code repositories. No C anywhere.**
+**335 organisations. 892 public code repositories. No C anywhere.**
 
-`go-desktop` holds no library. It holds the index — a way to find a capability
-without already knowing which organisation owns it — and
-[the tool](https://github.com/go-desktop/catalog) that generates it, so that no
-number on these pages is typed by hand.
+`go-desktop` holds the index — a way to find a capability without already knowing
+which organisation owns it — and [the tool](https://github.com/go-desktop/catalog)
+that generates it, so that no number on these pages is typed by hand. It also holds
+thin cross-OS desktop-session facades over the per-OS organisations (go-macos,
+go-freedesktop, go-mswin); [`sessionwatch`](https://github.com/go-desktop/sessionwatch)
+(lock, unlock, sleep, resume and shutdown events on macOS, Linux and Windows) is the
+first.
 
 Every library in the map is written in Go and compiled with `CGO_ENABLED=0`. That
 is not a stylistic preference. It is what makes one binary cross-compile to six
@@ -21,7 +24,7 @@ a libc — three things a single cgo dependency takes away permanently.
 
 **One organisation per domain, one repository per capability.** A program that
 needs an ext4 reader takes an ext4 reader, not a storage framework. This is why
-there are 333 organisations rather than a handful of monorepos: the unit of reuse
+there are 335 organisations rather than a handful of monorepos: the unit of reuse
 is the capability, and a capability that lives in its own module can be depended
 on without dragging in the rest of its family.
 
