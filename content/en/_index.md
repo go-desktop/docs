@@ -5,7 +5,7 @@ weight: 10
 
 # The pure-Go ecosystem {#the-pure-go-ecosystem}
 
-**335 organisations. 892 public code repositories. No C anywhere.**
+**335 organisations. 896 public code repositories. No C anywhere.**
 
 `go-desktop` holds the index — a way to find a capability without already knowing
 which organisation owns it — and [the tool](https://github.com/go-desktop/catalog)
