@@ -89,8 +89,6 @@ params:
     enable: true
     displayCopyright: false
     displayPoweredBy: false
-  page:
-    width: normal
   editURL:
     # ⛔ TWO DEFECTS LIVED IN THIS ONE LINE, and every "Edit this page on
     # GitHub" link was a 404 for as long as they did.
