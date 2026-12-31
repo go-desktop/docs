@@ -43,6 +43,9 @@ domain, not in the repository that happens to need it first.
 | Talk to D-Bus | `github.com/godbus/dbus/v5` — the reference library, itself CGO-free |
 | Call an Objective-C API on macOS | [`go-macos/objc`](https://github.com/go-macos/objc) |
 | Call a Win32 or WinRT API | [`go-mswin/win32`](https://github.com/go-mswin/win32), [`go-mswin/winrt`](https://github.com/go-mswin/winrt) |
+| Write a program that runs as a Windows service | [`go-mswin/svc`](https://github.com/go-mswin/svc) |
+| Read a Windows registry hive file, or edit a value in it | [`go-mswin/regf`](https://github.com/go-mswin/regf) |
+| Configure network interfaces, a pf anchor or WireGuard peers on OpenBSD | [`go-openbsd/kernel`](https://github.com/go-openbsd/kernel) |
 | Find `HOME`, `TMPDIR` or the DNS servers inside an Android APK | [`go-aosp/hostenv`](https://github.com/go-aosp/hostenv) — what the Java host hands a CGO-free payload |
 
 ## Graphics and text {#graphics-and-text}
@@ -81,6 +84,7 @@ domain, not in the repository that happens to need it first.
 | I need to… | Use |
 | --- | --- |
 | Read a partition table | [`go-volumes/gpt`](https://github.com/go-volumes/gpt) |
+| Read, check or grow an OpenBSD disklabel | [`go-volumes/disklabel`](https://github.com/go-volumes/disklabel) |
 | Address a block device, pool, replica or S3 object as one thing | [`go-volumes/interface`](https://github.com/go-volumes/interface) |
 | Mount and read ext4, xfs, btrfs, zfs, apfs, ntfs, … | [`go-filesystems`](https://github.com/go-filesystems) — one repository per format |
 | Work out what filesystem an image holds | [`go-filesystems/detect`](https://github.com/go-filesystems/detect) |
@@ -92,6 +96,8 @@ domain, not in the repository that happens to need it first.
 | Compress with LZ4, LZFSE or deflate | [`go-compressions`](https://github.com/go-compressions) |
 | Transfer only what changed | [`go-deltasync`](https://github.com/go-deltasync) |
 | Split a stream into content-defined chunks | [`go-deltasync/chunk`](https://github.com/go-deltasync/chunk) — the one chunker |
+| Diff or align two sequences of anything | [`go-deltasync/seqdiff`](https://github.com/go-deltasync/seqdiff) |
+| Encrypt or decrypt CMS EnvelopedData | [`go-encryptions/cms`](https://github.com/go-encryptions/cms) |
 | Erasure-code data | [`go-erasure/reedsolomon`](https://github.com/go-erasure/reedsolomon) |
 
 ## Firmware, boot and trust {#firmware-boot-and-trust}
