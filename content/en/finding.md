@@ -43,9 +43,9 @@ domain, not in the repository that happens to need it first.
 | Talk to D-Bus | `github.com/godbus/dbus/v5` — the reference library, itself CGO-free |
 | Call an Objective-C API on macOS | [`go-macos/objc`](https://github.com/go-macos/objc) |
 | Call a Win32 or WinRT API | [`go-mswin/win32`](https://github.com/go-mswin/win32), [`go-mswin/winrt`](https://github.com/go-mswin/winrt) |
-| Run a program as a Windows service | [`go-mswin/svc`](https://github.com/go-mswin/svc) |
+| Write a program that runs as a Windows service | [`go-mswin/svc`](https://github.com/go-mswin/svc) |
 | Read a Windows registry hive file, or edit a value in it | [`go-mswin/regf`](https://github.com/go-mswin/regf) |
-| Read network interfaces, addresses or routes from the OpenBSD kernel | [`go-openbsd/kernel`](https://github.com/go-openbsd/kernel) |
+| Configure network interfaces, a pf anchor or WireGuard peers on OpenBSD | [`go-openbsd/kernel`](https://github.com/go-openbsd/kernel) |
 | Find `HOME`, `TMPDIR` or the DNS servers inside an Android APK | [`go-aosp/hostenv`](https://github.com/go-aosp/hostenv) — what the Java host hands a CGO-free payload |
 
 ## Graphics and text {#graphics-and-text}
