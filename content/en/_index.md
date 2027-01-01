@@ -5,7 +5,7 @@ weight: 10
 
 # The pure-Go ecosystem {#the-pure-go-ecosystem}
 
-**336 organisations. 926 public code repositories. No C anywhere.**
+**337 organisations. 927 public code repositories. No C anywhere.**
 
 `go-desktop` holds the index — a way to find a capability without already knowing
 which organisation owns it — and [the tool](https://github.com/go-desktop/catalog)
@@ -24,7 +24,7 @@ a libc — three things a single cgo dependency takes away permanently.
 
 **One organisation per domain, one repository per capability.** A program that
 needs an ext4 reader takes an ext4 reader, not a storage framework. This is why
-there are 336 organisations rather than a handful of monorepos: the unit of reuse
+there are 337 organisations rather than a handful of monorepos: the unit of reuse
 is the capability, and a capability that lives in its own module can be depended
 on without dragging in the rest of its family.
 
